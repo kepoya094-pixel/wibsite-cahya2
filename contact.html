@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qomariyah Cahyaningsih Personal Website</title>
+    <link rel="stylesheet" href="CSS.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="cv-dian.pdf">Download CV</a> |
+        <a href="contact.html">Contact</a> |
+        <a href="about.html">About me</a>
+    </nav>
+
+    <hr />
+
+    <div>
+        <h1>Contact Me</h1>
+        <form>
+           <form onsubmit="kirimPesan(event)">
+    <label>Email</label><br>
+    <input type="email" id="email" placeholder="alamat email" required>
+
+    <br><br>
+
+    <label>Pesan</label><br>
+    <textarea id="message" placeholder="Tulis pesan anda..." rows="4" cols="50" required></textarea>
+
+    <br><br>
+
+    <button type="submit">Kirim</button>
+</form>
+
+<p id="notif" style="text-align:center; font-weight:bold;"></p>
+        </form>
+    </div>
+     <!-- ICON INSTAGRAM -->
+    <div style="text-align:center; margin-top:30px;">
+        <p>Follow Instagram saya</p>
+
+        <a href="https://instagram.com/l0vving.jaemin" target="_blank">
+            <i class="fab fa-instagram" style="font-size:30px;"></i>
+        </a>
+
+    </div>
+
+    <hr>
+    <footer style="text-align: center;">
+        <p>Copyright &copy; 2026 Qomariyah Cahyaningsih.</p>
+    </footer>
+    
+</body>
+</html>

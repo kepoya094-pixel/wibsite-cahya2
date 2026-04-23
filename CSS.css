@@ -1,0 +1,202 @@
+/* IMPORT FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* BODY */
+body{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    color:white;
+    min-height:100vh;
+}
+
+/* NAVBAR TRANSPARAN */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    position:sticky;
+    top:0;
+    backdrop-filter: blur(10px);
+    background:rgba(255,255,255,0.1);
+}
+
+/* LOGO */
+.logo{
+    font-size:24px;
+    font-weight:600;
+}
+
+/* MENU */
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#ffd369;
+}
+
+/* SECTION */
+section{
+    padding:80px 10%;
+}
+
+/* TITLE */
+h1{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+/* ABOUT */
+.about{
+    animation:fadeUp 1s ease;
+}
+
+/* PORTFOLIO BUTTON */
+.btn{
+    display:inline-block;
+    padding:10px 25px;
+    background:#ffd369;
+    color:black;
+    border-radius:25px;
+    text-decoration:none;
+    margin-top:15px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* SKILL BAR */
+.skill{
+    margin:20px 0;
+}
+
+.skill-name{
+    margin-bottom:5px;
+}
+
+.skill-bar{
+    height:10px;
+    background:#ffffff33;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.skill-fill{
+    height:100%;
+    width:0;
+    background:#ffd369;
+    animation:skillFill 2s forwards;
+}
+
+/* SKILL ANIMATION */
+.html{
+    width:90%;
+}
+
+.css{
+    width:85%;
+}
+
+.js{
+    width:70%;
+}
+
+/* SOCIAL MEDIA */
+.social{
+    margin-top:30px;
+}
+
+.social a{
+    font-size:22px;
+    margin-right:15px;
+    color:white;
+    transition:0.3s;
+}
+
+.social a:hover{
+    color:#ffd369;
+    transform:scale(1.2);
+}
+
+/* ANIMATION */
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes skillFill{
+    from{
+        width:0;
+    }
+}
+
+/* DARK MODE */
+.dark-mode{
+    background:#121212;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:10px;
+}
+
+h1{
+font-size:30px;
+}
+
+section{
+padding:60px 7%;
+}
+#notif{
+margin-top:20px;
+font-size:18px;
+color:#00ffcc;
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(10px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+}
